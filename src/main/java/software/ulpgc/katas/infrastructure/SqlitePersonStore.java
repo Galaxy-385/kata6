@@ -1,4 +1,3 @@
-
 package software.ulpgc.katas.infrastructure;
 
 import software.ulpgc.katas.architecture.Person;

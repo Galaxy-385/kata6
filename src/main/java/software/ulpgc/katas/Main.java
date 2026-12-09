@@ -10,20 +10,12 @@ import java.util.List;
 
 public class Main {
     public static void main(String[] args) throws Exception {
-        String password = System.getenv("MYSQL_ROOT_PASSWORD");
-
-        if (password == null || password.isBlank()) {
-            throw new IllegalStateException(
-                    "MYSQL_ROOT_PASSWORD environment variable is not set"
-            );
-        }
-
         try (RandomPersonStore source = new RandomPersonStore();
              PersonStore target = new LoggingPersonStore(
                      new MySqlPersonStore(
                              "//localhost:3306/kata6",
                              "root",
-                             password
+                             "root"
                      )
              )) {
 

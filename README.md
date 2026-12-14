@@ -128,4 +128,4 @@ docker compose down -v
 
 ## Demonstration
 
-**Video link:** [Insert link here](#)
+**Video link:** [https://youtu.be/UsbaEr3eQ84](#)
